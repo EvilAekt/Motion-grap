@@ -1,0 +1,42 @@
+{
+  "name": "motion-graphics-workspace",
+  "version": "1.0.0",
+  "description": "Production-grade Motion Graphics workspace built on Remotion v4, TypeScript, and FFmpeg",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "compositions": "remotion compositions src/index.ts",
+    "render:demo1": "remotion render src/index.ts Demo01-KineticTypography out/demo01-kinetic-typography.mp4",
+    "render:demo2": "remotion render src/index.ts Demo02-CorporateMotion out/demo02-corporate-motion.mp4",
+    "render:demo3": "remotion render src/index.ts Demo03-CinematicMotion out/demo03-cinematic-motion.mp4",
+    "render:demo4": "remotion render src/index.ts Demo04-InfographicMotion out/demo04-infographic-motion.mp4",
+    "render:demo5": "remotion render src/index.ts Demo05-AdvancedShowcase out/demo05-advanced-showcase.mp4",
+    "render:fintech-preview": "remotion render src/index.ts FintechShowcase-15sPreview out/fintech-showcase-preview.mp4",
+    "render:fintech-full": "remotion render src/index.ts FintechExplainer-48sFull out/fintech-explainer-full.mp4",
+    "render:magkom": "remotion render src/index.ts MAGKOM-ProductShowcase-60s MAGKOM_Product_Showcase_60s.mp4 --codec=h264 --crf=17",
+    "render:magkom:revised": "remotion render src/index.ts MAGKOM-ProductShowcase-60s MAGKOM_Product_Showcase_Final_Revised.mp4 --codec=h264 --crf=17 --overwrite",
+    "audio:magkom90": "node promo-video/scripts/generate-magkom-audio-90s.mjs",
+    "render:magkom90": "remotion render src/index.ts MAGKOM-ProductShowcase-90s MAGKOM_Product_Showcase_90s.mp4 --codec=h264 --crf=17 --overwrite",
+    "render:preset": "node scripts/render/render-preset.mjs",
+    "qa:video": "node scripts/validation/qa-video.mjs",
+    "audio:gen": "node scripts/audio/generate-demo-audio.mjs"
+  },
+  "dependencies": {
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/noise": "4.0.549",
+    "@remotion/paths": "4.0.549",
+    "@remotion/shapes": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.549",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.549",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}
